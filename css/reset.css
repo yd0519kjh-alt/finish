@@ -1,0 +1,20 @@
+/* --- [1] 기본 초기화 및 공통 스타일 --- */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Pretendard', sans-serif; color: #333; line-height: 1.6; scroll-behavior: smooth; }
+
+.container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+.section { margin-top: 80px; text-align: center; }
+.section h2 { font-size: 28px; margin-bottom: 30px; }
+
+
+/* --- [6] 기타 섹션 및 푸터 --- */
+.section-yellow { background: #fdf2bb; padding: 80px 0; margin-top: 80px; }
+.rec-box { display: flex; gap: 30px; padding: 30px; border: 1px solid #eee; border-radius: 20px; background: white; align-items: center; }
+.rec-left img { width: 400px; height: 280px; object-fit: cover; border-radius: 15px; }
+
+.delivery-footer { background: #f2f2f2; padding: 40px; text-align: center; margin-top: 100px; font-weight: bold; font-size: 18px; }
+
+.site-footer { background-color: #fff; padding: 60px 0; border-top: 1px solid #eee; color: #999; font-size: 13px; line-height: 1.8; }
+.footer-inner { display: flex; justify-content: space-between; align-items: flex-start; }
+.footer-left .phone { font-size: 28px; font-weight: 800; color: #333; }
+.footer-links a { text-decoration: none; color: #666; font-weight: bold; margin-right: 15px; }

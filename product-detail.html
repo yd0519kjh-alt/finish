@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <title>상품 상세페이지 - 집반찬연구소</title>
+<link rel="stylesheet" href="css/reset.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/main.css">
+<link rel="stylesheet" href="css/sub.css">
+</head>
+<body>
+    <header class="main-header">
+        <div class="header-inner container">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="반찬을 입력해주세요.">
+                <button>🔍</button>
+            </div>
+            <h1 class="logo"><a href="index.html"><img src="img/logo.png" alt="집반찬연구소"></a></h1>
+            <nav class="icon-menu">
+                <a href="#" class="menu-item"><span class="icon">📞</span><span class="txt">전화주문</span></a>
+                <a href="#" class="menu-item"><span class="icon">⠿</span><span class="txt">반찬보기</span></a>
+                <a href="#" class="menu-item"><span class="icon">🛍️</span><span class="txt">장바구니</span></a>
+            </nav>
+        </div>
+    </header>
+
+     <nav class="main-nav">
+        <div class="container">
+    <ul>
+        <li class="active"><a href="#">홈</a></li>
+        <li><a href="#newSection">신상품</li>
+        <li><a href="#bestSection">베스트</a></li>
+        
+        <li><a href="#mdSection">MD추천</a></li>
+        <li><a href="#springSection">봄나물</a></li>
+        <li><a href="#wonderSection">원더스푼</a></li>
+        <li><a href="#regularSection">정기식단</a></li>
+    </ul>
+</div>
+    </nav>
+
+
+
+    <main class="container detail-container">
+        <div class="detail-wrapper">
+            <div class="detail-left" id="productImgBox"></div>
+            <div class="detail-right">
+                <div class="product-tags">
+                    <span class="tag new">신제품</span>
+                    <span class="tag mild">맵지않음</span>
+                </div>
+                <h2 id="pName" class="product-title">로딩 중...</h2>
+                <p id="pDesc" class="product-desc">상품 설명을 불러오고 있습니다.</p>
+                <div id="pPrice" class="product-price">0원</div>
+
+                <div class="order-box">
+                    <div class="option-row">
+                        <span class="label">상품 수량</span>
+                        <div class="qty-selector">
+                            <button onclick="changeQty(-1)">-</button>
+                            <input type="number" id="qtyInput" value="1" readonly>
+                            <button onclick="changeQty(1)">+</button>
+                        </div>
+                    </div>
+                    <div class="total-row">
+                        <span class="label">총 상품 금액</span>
+                        <span id="totalPrice" class="total-price">0원</span>
+                    </div>
+                </div>
+
+                <div class="action-btns">
+                    <button class="wish-btn">♡</button>
+                    <button class="cart-btn">장바구니 담기</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="review-summary-bar">
+            <span class="star">★ 4.7</span>
+            <span class="count">16명의 고객님이 인증한 반찬</span>
+        </div>
+
+        <section class="detail-tabs-section">
+            <ul class="detail-tab-menu">
+                <li class="active" onclick="openTab(event, 'tab-desc')">반찬설명</li>
+                <li onclick="openTab(event, 'tab-info')">상품정보</li>
+                <li onclick="openTab(event, 'tab-review')"><span class="review-count">16</span>상품후기</li>
+            </ul>
+
+            <div id="tab-desc" class="tab-content active">
+                <div class="description-banner">
+                    <img src="img/banner10.png" alt="원더스푼 홍보">
+                    <div class="banner-text-overlay"><a href="#" class="more-link">자세히보기 ❯</a></div>
+                </div>
+
+                <div class="product-detail-info">
+    <div class="detail-visual" id="detailVisual"></div> 
+    
+    <div class="detail-text-box">
+        <h3 class="info-title" id="infoTitle"></h3>
+        <p class="info-sub" id="infoSub"></p>
+        <p class="info-main" id="infoMain"></p>
+    </div>
+                </div>
+
+                <div class="packaging-section">
+                    <h3 class="section-title">담음새</h3>
+                    <div class="packaging-box"><img src="img/ds1.png" alt="담음새"></div>
+                </div>
+
+                <div class="product-spec-section">
+                    <h3 class="section-title">상품 정보 제공 고시</h3>
+                    <table class="spec-table">
+                        <tr><th>제품명</th><td>상세정보참고</td></tr>
+                        <tr><th>용량</th><td>상세정보참고</td></tr>
+                        <tr><th>소비기한</th><td>상세정보참고</td></tr>
+                        <tr><th>원재료명 및 함량</th><td>상세정보참고</td></tr>
+                        <tr><th>보관방법(취급방법)</th><td>상세정보참고</td></tr>
+                        <tr><th>제조원 및 판매원</th><td>상세정보참고</td></tr>
+                        <tr><th>소비자 상담실</th><td>1588-3754</td></tr>
+                    </table>
+                </div>
+
+                <div class="label-section">
+                    <h3 class="section-title">상세정보</h3>
+                    <div class="label-box"><img src="img/ds2.png" alt="상품라벨"></div>
+                </div>
+            </div>
+
+            <div id="tab-info" class="tab-content">
+                <div class="info-placeholder">상세 상품 정보 고시 영역입니다.</div>
+            </div>
+
+            <div id="tab-review" class="tab-content">
+                <div class="review-container">
+                    <h3 class="review-title">상품후기</h3>
+                    <div class="photo-review-section">
+                        <p class="section-subtitle">사진후기</p>
+                        <div class="photo-grid">
+                            <img src="img/hugi1.png" alt="후기1">
+                            <img src="img/hugi2.png" alt="후기2">
+                            <img src="img/hugi3.png" alt="후기3">
+                        </div>
+                    </div>
+                    <ul class="review-list">
+                        <li>
+                            <div class="rev-header">
+                                <span class="rev-user">김*정</span> <span class="rev-stars">★★★★☆</span> <span class="rev-date">2026.03.07</span>
+                            </div>
+                            <p class="rev-body">기본 반찬으로 좋아요! 간이 세지 않아 아이들도 잘 먹네요.</p>
+                        </li>
+                        <li>
+                            <div class="rev-header">
+                                <span class="rev-user">박*윤</span> <span class="rev-stars">★★★★★</span> <span class="rev-date">2026.02.21</span>
+                            </div>
+                            <p class="rev-body">아이가 좋아하니 자주 시키고 있습니다. 배송도 빨라요!</p>
+                        </li>
+                    </ul>
+                    <button class="btn-review-more">더보기 ∨</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="together-section">
+            <div class="together-header">
+                <h3>같이 먹으면 더 맛있는 반찬</h3>
+                <p>이 반찬을 보신 다른 고객님이 같이 담은 반찬이에요!</p>
+            </div>
+            <div class="together-grid container">
+                <div class="together-card">
+                    <div class="together-img"><img src="img/sub1.png" alt="어묵볶음"><button class="mini-cart">🛒</button></div>
+                    <div class="together-info"><h4>모둠 어묵볶음</h4><p>4,300원</p></div>
+                </div>
+                <div class="together-card">
+                    <div class="together-img"><img src="img/sub2.png" alt="감자조림"><button class="mini-cart">🛒</button></div>
+                    <div class="together-info"><h4>간장 감자조림</h4><p>3,500원</p></div>
+                </div>
+                <div class="together-card">
+                    <div class="together-img"><img src="img/sub3.png" alt="견과류조림"><button class="mini-cart">🛒</button></div>
+                    <div class="together-info"><h4>올리브유견과류조림</h4><p>4,300원</p></div>
+                </div>
+                <div class="together-card">
+                    <div class="together-img"><img src="img/sub4.png" alt="잡채"><button class="mini-cart">🛒</button></div>
+                    <div class="together-info"><h4>불고기잡채</h4><p>18,800원</p></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <div class="footer-left">
+                <p class="phone">1588-3754</p>
+                <p class="email">zipbanchan@sannamchon.co.kr</p>
+                <p class="hours">평일 08:30~17:30 / 점심시간 12:00~13:00</p>
+            </div>
+            <div class="footer-right">
+                <p><strong>집반찬연구소</strong> | 대표자 : 박종철</p>
+                <p>사업자등록번호 : 121-86-17743 | 개인정보보호책임자 : 정문채</p>
+                <p class="copyright">Copyright © SANNAMCHON CORP. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/product-detail.js"></script>
+</body>
+</html>

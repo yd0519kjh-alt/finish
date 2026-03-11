@@ -1,0 +1,40 @@
+{
+  "mdProducts": [
+    { "tags": ["신제품", "맵지않음"], "name": "[원더스푼] 된장국", "price": 3300, "img": "img/image9.png" },
+    { "tags": ["신제품", "맵지않음"], "name": "[원더스푼] 맑은 순두부찌개", "price": 4300, "img": "img/image10.png" },
+    { "tags": ["신제품", "맵지않음"], "name": "[원더스푼] 맛살 계란 덮밥", "price": 4300, "img": "img/image11.png" },
+    { "tags": ["신제품", "맵지않음"], "name": "[원더스푼] 한우 스테이크소스 덮밥", "price": 4000, "discount": "11%", "img": "img/image12.png" }
+  ],
+  "springProducts": [
+    { "isNew": true, "name": "새콤달콤 돌나물무침", "price": 5600, "img": "img/img1.png" },
+    { "isNew": true, "name": "달래장", "price": 6800, "img": "img/img2.png" },
+    { "isNew": false, "name": "봄나물 샐러드", "price": 8800, "img": "img/img3.png" },
+    { "isNew": true, "name": "달래 된장찌개", "price": 11800, "img": "img/img4.png" }
+  ],
+  "newArrivals": [
+    { "discount": "11%", "name": "[원더스푼] 한돈 순두부 덮밥", "price": 3400, "img": "img/zz1.png" },
+    { "discount": "12%", "name": "[원더스푼] 한우 하이라이스 덮밥", "price": 3800, "img": "img/zz2.png" },
+    { "discount": "13%", "name": "[원더스푼] 한우 삼색 소보로 덮밥", "price": 4200, "img": "img/zz3.png" },
+    { "name": "저당 두부면 팟타이", "price": 8300, "img": "img/zz4.png" }
+  ],
+  "wonderSpoon": [
+    { "name": "[원더스푼] 된장국", "price": 3300, "img": "img/image9.png" },
+    { "name": "[원더스푼] 맑은 감자국", "price": 3300, "img": "img/zz8.png" },
+    { "discount": "11%", "name": "[원더스푼] 한돈 순두부 덮밥", "price": 3400, "img": "img/zz1.png" },
+    { "discount": "12%", "name": "[원더스푼] 한우 하이라이스 덮밥", "price": 3800, "img": "img/zz2.png" }
+  ],
+  "regularMeals": [
+    { "name": "골고루반찬식단", "price": 29600, "discount": "15%", "img": "img/ss1.png" },
+    { "name": "실속식단", "price": 31300, "discount": "15%", "img": "img/ss2.png" },
+    { "name": "시니어식단", "price": 33800, "discount": "15%", "img": "img/ss3.png" },
+    { "name": "건강한 시니어식단", "price": 39600, "discount": "15%", "img": "img/ss4.png" }
+  ],
+  "weeklyBest": [
+    { "rank": 1, "name": "한돈 메추리알 장조림", "price": 5900, "img": "img/best1.png" },
+    { "rank": 2, "name": "국산 깻잎무침", "price": 4300, "img": "img/best2.png" },
+    { "rank": 3, "name": "진미채볶음", "price": 5500, "img": "img/best3.png" },
+    { "rank": 4, "name": "멸치견과류볶음", "price": 4800, "img": "img/best4.png" },
+    { "rank": 5, "name": "소고기무국", "price": 7200, "img": "img/best5.png" },
+    { "rank": 6, "name": "우엉조림", "price": 3900, "img": "img/best6.png" }
+  ]
+}

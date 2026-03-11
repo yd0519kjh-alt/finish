@@ -1,0 +1,12 @@
+{
+  "customerRec": {
+    "userName": "고*수",
+    "comment": "매일 아침 차리는 게 정말 일이었는데 금방 금방 준비해서 건강하게 먹을 수 있었어요!",
+    "mainImg": "img/a.png",
+    "products": [
+      { "name": "옥수수 버무리", "price": 2800, "img": "img/zz5.png" },
+      { "name": "시금치나물", "price": 5800, "img": "img/zz6.png" },
+      { "name": "감자채볶음", "price": 2800, "img": "img/zz7.png" }
+    ]
+  }
+}

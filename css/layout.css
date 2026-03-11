@@ -1,0 +1,27 @@
+/* --- [2] 헤더 & 네비게이션 --- */
+.top-util { background: #fff; padding: 10px 0; border-bottom: 1px solid #f5f5f5; }
+.top-util .user-menu { text-align: right; font-size: 12px; color: #888; }
+.top-util a { cursor: pointer; margin: 0 5px; text-decoration: none; color: inherit; }
+
+.main-header { padding: 10px 0; border-bottom: 1px solid #eee; background: #fff; }
+.header-inner { display: flex; justify-content: space-between; align-items: center; padding: 20px 0; }
+
+.logo { text-align: center; flex: 1; }
+.logo img { height: 60px; display: block; margin: 0 auto; transition: transform 0.3s; }
+.logo img:hover { transform: scale(1.05); }
+
+.search-box { flex: 1; display: flex; max-width: 300px; border: 1px solid #ddd; border-radius: 8px; padding: 8px 15px; background: #fff; }
+.search-box input { border: none; outline: none; width: 100%; font-size: 14px; }
+.search-box button { background: none; border: none; color: #1d4d2f; font-weight: bold; cursor: pointer; }
+
+.icon-menu { display: flex; gap: 25px; align-items: center; flex: 1; justify-content: flex-end; }
+.menu-item { text-decoration: none; color: #333; display: flex; flex-direction: column; align-items: center; transition: color 0.3s; }
+.menu-item .icon { font-size: 24px; margin-bottom: 5px; }
+.menu-item .txt { font-size: 13px; font-weight: 600; }
+.menu-item:hover { color: #1d4d2f; }
+
+.main-nav { background: #fff; border-bottom: 1px solid #eee; position: sticky; top: 0; z-index: 1000; }
+.main-nav ul { display: flex; justify-content: center; list-style: none; padding: 15px 0; }
+.main-nav li { margin: 0 15px; }
+.main-nav a { text-decoration: none; color: #333; font-weight: 600; font-size: 15px; }
+.main-nav a:hover, .main-nav li.active a { color: #1d4d2f; }

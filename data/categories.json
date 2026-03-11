@@ -1,0 +1,12 @@
+{
+  "categories": [
+    { "name": "개학! 5분식탁", "img": "img/image1.png", "isHot": true },
+    { "name": "원더스푼", "img": "img/image2.png", "isHot": true },
+    { "name": "정기 식단", "img": "img/image3.png", "isHot": true },
+    { "name": "저당 반찬", "img": "img/image4.png" },
+    { "name": "알뜰 반찬", "img": "img/image5.png" },
+    { "name": "어린이 반찬", "img": "img/image6.png" },
+    { "name": "비빔밥", "img": "img/image7.png" },
+    { "name": "신제품", "img": "img/image8.png" }
+  ]
+}

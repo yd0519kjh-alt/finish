@@ -1,0 +1,253 @@
+
+/* --- [7] 상품 상세 페이지(서브페이지) 전용 스타일 --- */
+
+/* 상세 페이지 전체 컨테이너 및 레이아웃 */
+.detail-container { padding: 60px 0; }
+.detail-wrapper { display: flex; gap: 50px; align-items: flex-start; margin-bottom: 50px; }
+
+/* 왼쪽 상품 이미지 */
+.detail-left { flex: 1.1; border-radius: 12px; overflow: hidden; background: #f9f9f9; }
+.detail-left img { width: 100%; display: block; }
+
+/* 오른쪽 구매 정보 영역 */
+.detail-right { flex: 0.9; text-align: left; }
+.product-tags { margin-bottom: 12px; }
+.tag { font-size: 11px; padding: 2px 8px; border-radius: 4px; margin-right: 6px; font-weight: bold; }
+.tag.new { background: #fce4ec; color: #e91e63; } /* 신제품 태그 */
+.tag.mild { background: #fff3e0; color: #fb8c00; } /* 맵지않음 태그 */
+
+.product-title { font-size: 34px; font-weight: 800; color: #333; margin-bottom: 8px; }
+.product-desc { font-size: 16px; color: #888; margin-bottom: 20px; }
+.product-price { font-size: 28px; font-weight: 800; color: #333; padding-bottom: 25px; border-bottom: 1px solid #eee; margin-bottom: 30px; }
+
+/* 수량 선택 및 총 금액 박스 */
+.order-box { border-top: 1px solid #333; padding-top: 25px; margin-bottom: 40px; }
+.option-row, .total-row { display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px; }
+.label { font-size: 15px; color: #666; font-weight: 600; }
+
+.qty-selector { display: flex; border: 1px solid #ddd; background: #fff; }
+.qty-selector button { width: 35px; height: 35px; border: none; background: none; cursor: pointer; font-size: 18px; }
+.qty-selector input { width: 45px; text-align: center; border: none; font-weight: bold; font-size: 16px; }
+
+.total-price { font-size: 30px; font-weight: 800; color: #333; }
+
+/* 하단 액션 버튼 */
+.action-btns { display: flex; gap: 12px; }
+.wish-btn { width: 55px; height: 55px; border: 1px solid #ddd; border-radius: 6px; background: #fff; font-size: 22px; cursor: pointer; color: #ccc; transition: 0.3s; }
+.wish-btn:hover { color: #e33; border-color: #e33; }
+.cart-btn { flex: 1; height: 55px; border: none; border-radius: 6px; background: #1d4d2f; color: #fff; font-size: 17px; font-weight: bold; cursor: pointer; }
+
+/* 리뷰 요약 바 */
+.review-summary-bar { background: #f8f8f8; padding: 18px; border-radius: 10px; text-align: center; font-size: 15px; margin-bottom: 80px; }
+.review-summary-bar .star { color: #1d4d2f; font-weight: bold; margin-right: 12px; }
+.review-summary-bar .count { color: #666; }
+
+/* --- [8] 상세 탭 메뉴 및 설명 섹션 --- */
+.detail-tabs-section { border-top: 1px solid #eee; }
+.detail-tab-menu { display: flex; justify-content: center; list-style: none; border-bottom: 1px solid #eee; background: #fff; }
+.detail-tab-menu li { padding: 20px 60px; cursor: pointer; font-size: 17px; font-weight: bold; color: #bbb; position: relative; }
+.detail-tab-menu li.active { color: #1d4d2f; }
+.detail-tab-menu li.active::after { content: ''; position: absolute; bottom: -1px; left: 0; width: 100%; height: 3px; background: #1d4d2f; }
+
+.review-count { position: absolute; top: 10px; right: 40px; background: #e8f5e9; color: #1d4d2f; font-size: 11px; padding: 2px 6px; border-radius: 4px; }
+
+/* 상세 설명 배너 및 텍스트 블록 */
+.tab-content { display: none; padding: 60px 0; }
+.tab-content.active { display: block; }
+
+.description-banner { position: relative; width: 100%; margin-bottom: 80px; overflow: hidden; border-radius: 15px; }
+.description-banner img { width: 100%; display: block; }
+.banner-text-overlay { position: absolute; top: 15%; left: 8%; text-align: left; }
+.more-link { text-decoration: none; color: #333; font-weight: bold; border-bottom: 1px solid #333; }
+
+/* 된장국 상세 설명 블록 (이미지 image_221296.jpg 기반) */
+.product-detail-info { max-width: 850px; margin: 0 auto; text-align: left; }
+.detail-visual { width: 100%; margin-bottom: 45px; border-radius: 12px; overflow: hidden; }
+.detail-visual img { width: 100%; display: block; }
+.info-title { font-size: 40px; font-weight: 800; color: #333; margin-bottom: 15px; }
+.info-sub { font-size: 20px; font-weight: 600; color: #666; margin-bottom: 35px; }
+.info-main { font-size: 18px; line-height: 1.8; color: #888; word-break: keep-all; }
+
+/* --- 상품 담음새 섹션 스타일 --- */
+.product-packaging-section {
+    max-width: 850px;
+    margin: 100px auto;
+    text-align: left;
+}
+
+.packaging-main-title {
+    font-size: 36px;
+    font-weight: 800;
+    color: #333;
+    margin-bottom: 40px;
+    padding-left: 10px;
+}
+
+.packaging-visual-box {
+    width: 100%;
+    background-color: #f7f7f7; /* 이미지와 유사한 연한 회색 배경 */
+    padding: 60px 0;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.packaging-visual-box img {
+    max-width: 90%; /* 이미지 사이즈가 너무 크지 않게 조절 */
+    height: auto;
+    display: block;
+}
+
+/* 하단 여백 추가 */
+.product-packaging-section::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 1px;
+    background: #eee;
+    margin-top: 100px;
+}
+
+/* --- 상품 상세정보 라벨 섹션 스타일 --- */
+.product-info-label-section {
+    max-width: 850px;
+    margin: 100px auto;
+    text-align: left;
+}
+
+.info-label-title {
+    font-size: 36px;
+    font-weight: 800;
+    color: #333;
+    margin-bottom: 40px;
+    padding-left: 10px;
+}
+
+.info-label-visual {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+    background-color: #f9f9f9; /* 라벨이 잘 보이도록 연한 배경 */
+    border-radius: 20px;
+    border: 1px solid #eee;
+}
+
+.info-label-visual img {
+    max-width: 100%; /* 라벨 이미지는 글자가 잘 보여야 하므로 크게 유지 */
+    height: auto;
+    display: block;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05); /* 살짝 입체감 부여 */
+}
+
+.info-footer-text {
+    margin-top: 30px;
+    text-align: center;
+    color: #999;
+    font-size: 14px;
+}
+
+/* 전체 페이지 하단 여백 마무리 */
+.product-info-label-section {
+    padding-bottom: 120px;
+}
+
+/* --- 최종 상세 페이지 보강 스타일 --- */
+.section-title { font-size: 32px; font-weight: 800; margin: 80px 0 30px; text-align: left; }
+
+/* 담음새 섹션 */
+.packaging-box { background: #f8f8f8; padding: 50px; border-radius: 15px; text-align: center; }
+.packaging-box img { max-width: 100%; height: auto; }
+
+/* 상세정보 라벨 섹션 */
+.label-box { background: #fff; padding: 40px; border: 1px solid #eee; border-radius: 15px; text-align: center; }
+.label-box img { max-width: 100%; box-shadow: 0 5px 15px rgba(0,0,0,0.05); }
+
+/* 푸터 레이아웃 */
+.site-footer { padding: 60px 0; border-top: 1px solid #eee; background: #fff; color: #888; font-size: 13px; }
+.footer-inner { display: flex; justify-content: space-between; align-items: flex-start; }
+.footer-left .phone { font-size: 28px; font-weight: 800; color: #333; margin-bottom: 5px; }
+.footer-right { text-align: right; line-height: 1.8; }
+
+/* --- 상품 정보 고시 테이블 스타일 --- */
+.product-spec-section {
+    max-width: 850px;
+    margin: 50px auto;
+    border-top: 1px solid #333; /* 맨 위는 조금 더 진한 선 */
+}
+
+.spec-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+    color: #666;
+}
+
+.spec-table th, .spec-table td {
+    padding: 15px 10px;
+    border-bottom: 1px solid #eee; /* 가로 구분선 */
+    text-align: left;
+}
+
+.spec-table th {
+    width: 25%;
+    background-color: #fff;
+    color: #333;
+    font-weight: 600;
+}
+
+.spec-table td {
+    width: 75%;
+}
+
+/* 마우스 올렸을 때 살짝 강조 (선택 사항) */
+.spec-table tr:hover {
+    background-color: #fafafa;
+}
+
+/* --- 추천 및 후기 섹션 스타일 --- */
+.together-section { padding: 80px 0; border-top: 1px solid #eee; margin-top: 50px; }
+.together-header { text-align: center; margin-bottom: 40px; }
+.together-header h3 { font-size: 28px; font-weight: 800; margin-bottom: 10px; }
+.together-header p { color: #888; }
+
+.together-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px; }
+.together-card { text-align: left; }
+.together-img { position: relative; border-radius: 10px; overflow: hidden; background: #f4f4f4; }
+.together-img img { width: 100%; display: block; transition: 0.3s; }
+.together-card:hover img { transform: scale(1.05); }
+
+/* 이미지 위 장바구니 아이콘 */
+.mini-cart { 
+    position: absolute; bottom: 10px; right: 10px; 
+    width: 35px; height: 35px; border-radius: 50%; 
+    border: none; background: rgba(0,0,0,0.5); color: #fff; 
+    cursor: pointer; font-size: 16px; 
+}
+
+.together-info h4 { font-size: 15px; margin: 15px 0 5px; font-weight: bold; }
+.together-info p { color: #333; font-weight: 800; }
+
+/* 리뷰 섹션 디자인 */
+.review-container { max-width: 900px; margin: 0 auto; text-align: left; }
+.review-title { font-size: 24px; font-weight: 800; text-align: center; margin-bottom: 40px; }
+
+.photo-review-wrap { margin-bottom: 40px; }
+.photo-review-wrap p { font-weight: bold; margin-bottom: 15px; }
+.photo-grid { display: flex; gap: 10px; }
+.photo-grid img { width: 100px; height: 100px; object-fit: cover; border-radius: 5px; cursor: pointer; }
+
+.review-list { list-style: none; border-top: 1px solid #333; }
+.review-list li { padding: 25px 0; border-bottom: 1px solid #eee; }
+.rev-info { margin-bottom: 10px; font-size: 14px; }
+.rev-user { font-weight: bold; margin-right: 15px; }
+.rev-stars { color: #1d4d2f; margin-right: 15px; }
+.rev-date { color: #ccc; }
+.rev-text { font-size: 15px; color: #555; }
+
+.btn-more-review { 
+    display: block; width: 150px; margin: 40px auto; 
+    padding: 10px; border: 1px solid #ddd; background: #fff; 
+    border-radius: 20px; color: #888; cursor: pointer; 
+}
